@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Winterlake RPG Companion",
+  "description": "An immersive companion app for a tabletop RPG set in the mysterious town of Winterlake. It provides location details, character info, ambient sounds, and a master panel for the game master to control the game world in real-time.",
+  "requestFramePermissions": []
+}
